@@ -1,0 +1,231 @@
+# Pulse of the City
+
+## NYC Taxi Ecosystem Data Analytics Investigation
+
+### Submitted By:
+
+Nikith Kolisetty
+
+### Roll Number:
+
+0317
+
+---
+
+# ACT I — A Number That Chooses the Story
+
+The last four digits of the roll number are 0317.
+
+Using the digital root method:
+
+[
+R = \text{digital root}(0+3+1+7)
+]
+
+[
+R = \text{digital root}(11)
+]
+
+[
+R = 2
+]
+
+The given function becomes:
+
+[
+f(x)=\frac{x^3}{3}-2x^2+3x
+]
+
+Differentiating:
+
+[
+f'(x)=x^2-4x+3
+]
+
+Setting:
+
+[
+f'(x)=0
+]
+
+[
+x^2-4x+3=0
+]
+
+[
+(x-1)(x-3)=0
+]
+
+Hence, the critical points are:
+
+[
+x=1,\ 3
+]
+
+These values define the analytical investigation range for the study.
+
+---
+
+# ACT II — The Raw City
+
+## Initial Dataset Inspection
+
+The raw NYC TLC dataset was inspected to understand its structure, identify missing values, and detect inconsistencies before preprocessing.
+
+Initial profiling revealed:
+
+* missing observations
+* zero-passenger trips
+* unrealistic trip distances
+* abnormal fare values
+* inconsistent trip durations
+
+These inconsistencies indicated that preprocessing was necessary before meaningful analysis could be performed.
+
+---
+
+## Data Cleaning Justification
+
+Data cleaning decisions were based on maintaining logical consistency within taxi trip behavior while minimizing analytical distortion.
+
+The following records were removed:
+
+* trips with missing values
+* trips with zero passengers
+* invalid trip distances
+* negative fare values
+* unrealistic trip durations
+
+This ensured that only logically valid transportation behavior remained in the dataset.
+
+---
+
+## Trip Duration Analysis
+
+Trip duration was derived using pickup and dropoff timestamps.
+
+Extremely short and excessively long durations were treated as statistically improbable observations and removed from the analysis to preserve realistic mobility behavior patterns.
+
+---
+
+# ACT III — People Inside the System
+
+## Hourly Demand Analysis
+
+Hourly taxi demand patterns were analyzed to understand recurring mobility behavior within the city.
+
+The observed demand curve demonstrated strong cyclical temporal behavior.
+
+Taxi activity remained low during early morning hours and increased sharply during active commuting periods. Peak transportation activity occurred during daytime and evening hours.
+
+This indicates that urban mobility behavior follows structured temporal rhythms rather than random fluctuations.
+
+---
+
+## Weekday Behavioral Analysis
+
+Taxi demand was analyzed across weekdays to evaluate behavioral dependence within the transportation ecosystem.
+
+The observed variations across weekdays suggest that transportation demand is strongly influenced by:
+
+* commuting behavior
+* professional activity
+* social mobility patterns
+
+This demonstrates that human temporal behavior plays a major role in shaping transportation demand dynamics.
+
+---
+
+# ACT IV — The City as a Signal
+
+## Revenue Behavior by Hour
+
+Revenue behavior was analyzed to determine whether periods of high demand corresponded to proportional economic efficiency.
+
+The analysis revealed that high transportation demand did not always produce maximum average revenue.
+
+Certain periods exhibited elevated average trip values despite lower trip frequencies, suggesting operational and behavioral variability within the transportation ecosystem.
+
+---
+
+## Trip Duration Distribution
+
+Trip duration distributions showed that the majority of taxi trips remained concentrated within relatively short and predictable duration intervals.
+
+This indicates overall transportation stability and consistent urban mobility behavior.
+
+However, a smaller number of extreme-duration trips were also observed, suggesting:
+
+* localized congestion
+* operational inefficiencies
+* traffic-related irregularities
+
+---
+
+## Signal Stability Assessment
+
+The NYC taxi ecosystem demonstrated recurring temporal demand patterns and structured mobility cycles.
+
+The presence of stable hourly demand rhythms suggests that the transportation system operates with overall structural stability.
+
+At the same time, duration outliers and economic inconsistencies reveal localized transportation stress within specific operational conditions.
+
+---
+
+# ACT V — Pressure on the System
+
+## Observed System Pressure
+
+The transportation ecosystem experienced varying levels of operational pressure across different time periods.
+
+Although high-demand intervals produced increased transportation activity, demand intensity and economic efficiency were not perfectly synchronized.
+
+This suggests that increased transportation activity does not always correspond to maximum operational efficiency.
+
+---
+
+## Congestion and Transportation Stability
+
+Trip duration analysis indicated that most transportation activity remained stable and predictable.
+
+However, the presence of long-duration outliers suggests:
+
+* traffic congestion
+* route inefficiencies
+* localized operational stress
+
+These anomalies indicate that while the system is broadly stable, certain transportation conditions can generate temporary instability within the ecosystem.
+
+---
+
+# ACT VI — The Decision Room
+
+## Final Conclusion
+
+The NYC taxi ecosystem appears to be structurally stable, with recurring hourly demand cycles and predictable mobility behavior patterns.
+
+The investigation revealed that:
+
+* transportation demand follows cyclical temporal rhythms
+* most taxi trips remain within stable duration ranges
+* human mobility behavior strongly influences transportation activity
+
+At the same time, indicators such as extreme-duration trips and inconsistent revenue-demand synchronization suggest the presence of localized inefficiencies and transportation stress.
+
+Overall, the transportation ecosystem demonstrates large-scale operational stability while still exhibiting smaller-scale anomalies and congestion-related irregularities.
+
+---
+
+# Limitations
+
+This investigation was conducted using a sampled subset of the NYC TLC dataset rather than the complete transportation database.
+
+As a result, certain long-term behavioral and economic trends may not be fully represented within the analysis.
+
+---
+
+# Final Reflection
+
+This investigation demonstrates how large-scale urban transportation systems behave as dynamic socio-economic networks influenced by human mobility behavior, temporal demand cycles, and operational constraints.
+
+The NYC taxi ecosystem exhibits structured recurring mobility patterns while simultaneously displaying localized irregularities that reflect the complex adaptive nature of urban transportation systems.
